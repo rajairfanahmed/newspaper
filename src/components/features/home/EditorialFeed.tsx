@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { motion } from "framer-motion";
 import { useState } from "react";
@@ -45,7 +45,7 @@ export function EditorialFeed() {
                         </div>
 
                         <span className="hidden md:block font-mono text-sm opacity-50 group-hover:text-voltage transition-colors">
-                            {article.date} • Read Now
+                            {article.date} • • Read Now
                         </span>
                     </motion.div>
                 ))}

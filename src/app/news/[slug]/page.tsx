@@ -1,5 +1,17 @@
-import { ArticleHeader } from "@/components/features/article/ArticleHeader";
+﻿import { ArticleHeader } from "@/components/features/article/ArticleHeader";
 import { ProgressBar } from "@/components/features/article/ProgressBar";
+
+export function generateStaticParams() {
+    return [
+        { slug: "mars-colony-one" },
+        { slug: "the-end-of-the-surgeon" },
+        { slug: "mars-is-lonely" },
+        { slug: "code-as-law" },
+        { slug: "the-quantum-depression" },
+        { slug: "silence-in-the-grid" },
+        { slug: "quantum-economy" }
+    ];
+}
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params;
